@@ -1,0 +1,28 @@
+# Maven
+target/
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Sensitive config (contains API keys & passwords)
+src/main/resources/application.yml
+
+# Claude Code
+.claude/
+
+# Bundled Maven (use system Maven or mvnw instead)
+apache-maven-3.9.7/
